@@ -1,0 +1,17 @@
+{
+  "mcp": {
+    "servers": {
+      "users": {
+        "type": "local",
+        "command": [
+          "pnpm",
+          "--prefix",
+          "/home/sajawal/Documents/coding/ai",
+          "--silent",
+          "run",
+          "dev"
+        ]
+      }
+    }
+  }
+}
