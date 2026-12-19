@@ -11,6 +11,10 @@
           "run",
           "dev"
         ]
+      },
+      "apify": {
+        "type": "remote",
+        "url": "https://mcp.apify.com/"
       }
     }
   }
